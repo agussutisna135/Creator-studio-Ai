@@ -17,8 +17,8 @@
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <meta name="apple-mobile-web-app-title" content="CreatorAI" />
-    <link rel="icon" type="image/svg+xml" href="%BASE_URL%icon.svg" />
-    <link rel="apple-touch-icon" href="%BASE_URL%apple-touch-icon.png" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -34,9 +34,36 @@
         }
       }
     </script>
+
+    <script>
+      (function () {
+        try {
+          if (!('serviceWorker' in navigator)) return;
+          var key = 'creator-studio-root-worker-cleaned';
+          if (sessionStorage.getItem(key)) return;
+          navigator.serviceWorker.getRegistrations().then(function (registrations) {
+            if (!registrations.length) return;
+            sessionStorage.setItem(key, '1');
+            Promise.all(registrations.map(function (registration) {
+              return registration.unregister();
+            })).then(function () {
+              if ('caches' in window) {
+                return caches.keys().then(function (keys) {
+                  return Promise.all(keys.map(function (cacheName) {
+                    return caches.delete(cacheName);
+                  }));
+                });
+              }
+            }).then(function () {
+              window.location.reload();
+            });
+          }).catch(function () {});
+        } catch (_) {}
+      })();
+    </script>
   </head>
   <body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 antialiased">
     <div id="root"></div>
-    <script type="module" src="%BASE_URL%src/main.tsx"></script>
+    <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

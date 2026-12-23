@@ -7,6 +7,8 @@ import {VitePWA} from 'vite-plugin-pwa';
 
 export default defineConfig(() => {
   return {
+    // The deployed URL is https://agussutisna135.github.io/ (user site), not a project subpath.
+    base: '/',
     plugins: [
       react(),
       tailwindcss(),
@@ -22,8 +24,8 @@ export default defineConfig(() => {
           background_color: '#0B1120',
           display: 'standalone',
           orientation: 'any',
-          start_url: '/Creator-studio-Ai/',
-          scope: '/Creator-studio-Ai/',
+          start_url: '/',
+          scope: '/',
           lang: 'id',
           icons: [
             {
@@ -48,7 +50,7 @@ export default defineConfig(() => {
         },
         workbox: {
           globPatterns: ['**/*.{js,css,html,ico,png,svg,woff,woff2}'],
-          navigateFallback: '/Creator-studio-Ai/index.html',
+          navigateFallback: '/index.html',
           navigateFallbackDenylist: [/^\/api\//, /^\/ads\.txt$/, /^\/robots\.txt$/, /^\/sitemap\.xml$/, /^\/uploads\//],
         },
         devOptions: {
