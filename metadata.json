@@ -1,0 +1,6 @@
+{
+  "name": "Creator Studio AI",
+  "description": "Free all-in-one platform for content creators, YouTubers, TikTokers, bloggers, affiliate marketers, and UMKM with AI generators, Thumbnail Studio, Script Writer, Content Planner, and more.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
