@@ -1,4 +1,8 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
+import thumbTech from './thumb_tech_studio_1798040980390.jpg';
+import thumbUmkm from './thumb_umkm_product_1798040984812.jpg';
+import thumbVlog from './thumb_vlog_lifestyle_1798040984024.jpg';
+import thumbFinance from './thumb_finance_minimal_1798040983878.jpg';
 import {
   ArrowDown,
   ArrowUp,
@@ -57,7 +61,7 @@ const TEMPLATES = [
   {
     id: 'tech',
     name: 'Tech Studio',
-    bgImage: '/src/assets/images/thumb_tech_studio_1798040980390.jpg',
+    bgImage: thumbTech,
     bgColor: '#0f172a',
     headline: 'SETUP KREATOR',
     subline: 'RINGKAS & JERNIH',
@@ -66,7 +70,7 @@ const TEMPLATES = [
   {
     id: 'umkm',
     name: 'Produk UMKM',
-    bgImage: '/src/assets/images/thumb_umkm_product_1798040984812.jpg',
+    bgImage: thumbUmkm,
     bgColor: '#111827',
     headline: 'FOTO PRODUK',
     subline: 'ESTETIK PAKAI HP',
@@ -75,7 +79,7 @@ const TEMPLATES = [
   {
     id: 'vlog',
     name: 'Vlog & Studio',
-    bgImage: '/src/assets/images/thumb_vlog_lifestyle_1798040984024.jpg',
+    bgImage: thumbVlog,
     bgColor: '#1e293b',
     headline: 'RUTINITAS HARIAN',
     subline: 'PRODUKTIF & TENANG',
@@ -84,7 +88,7 @@ const TEMPLATES = [
   {
     id: 'finance',
     name: 'Minimalist Abstract',
-    bgImage: '/src/assets/images/thumb_finance_minimal_1798040983878.jpg',
+    bgImage: thumbFinance,
     bgColor: '#0b1120',
     headline: 'STRATEGI 2027',
     subline: 'PANDUAN PEMULA',
