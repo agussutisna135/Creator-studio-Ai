@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
-import { useApp } from '../context/AppContext';
+import { useApp } from './AppContext.tsx';
 
 interface SEOHeadProps {
   title: string;

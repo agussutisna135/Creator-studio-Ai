@@ -1,15 +1,15 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { CalendarDays, ChevronLeft, ChevronRight, List, Plus, Trash2 } from 'lucide-react';
-import { AdSlot } from '../../components/AdSlot';
-import { SEOHead } from '../../components/SEOHead';
-import { useApp } from '../../context/AppContext';
+import { AdSlot } from './AdSlot.tsx';
+import { SEOHead } from './SEOHead.tsx';
+import { useApp } from './AppContext.tsx';
 import {
   deletePlannerItem,
   listPlannerItems,
   savePlannerItem,
   type PlannerItem,
-} from '../../lib/storage';
-import { PLATFORMS } from '../../lib/tools';
+} from './storage.ts';
+import { PLATFORMS } from './tools.ts';
 
 const STATUS_OPTIONS: Array<{ id: PlannerItem['status']; labelId: string; labelEn: string }> = [
   { id: 'idea', labelId: 'Ide', labelEn: 'Idea' },

@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { FlipHorizontal, Pause, Play, RotateCcw } from 'lucide-react';
-import { SEOHead } from '../../components/SEOHead';
-import { useApp } from '../../context/AppContext';
+import { SEOHead } from './SEOHead.tsx';
+import { useApp } from './AppContext.tsx';
 
 export const TeleprompterPage: React.FC = () => {
   const { t, markToolVisited } = useApp();

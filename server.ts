@@ -4,7 +4,7 @@ import express, { type NextFunction, type Request, type Response } from 'express
 import fs from 'fs';
 import path from 'path';
 import { createServer as createViteServer } from 'vite';
-import { chatWithGemini, generateWithGemini, isGeminiConfigured, type ChatMessage } from './server/gemini.ts';
+import { chatWithGemini, generateWithGemini, isGeminiConfigured, type ChatMessage } from './gemini.ts';
 import {
   ALLOWED_MODELS,
   TOOL_SLUGS,
@@ -22,7 +22,7 @@ import {
   type AdStatus,
   type AiConfig,
   type DirectAd,
-} from './server/store.ts';
+} from './store.ts';
 
 dotenv.config();
 

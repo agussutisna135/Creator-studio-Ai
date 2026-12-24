@@ -6,7 +6,7 @@ import '@fontsource/dm-sans/700.css';
 import { createRoot } from 'react-dom/client';
 import { BrowserRouter } from 'react-router-dom';
 import App from './App.tsx';
-import { AppProvider } from './context/AppContext.tsx';
+import { AppProvider } from './AppContext.tsx';
 import './index.css';
 
 createRoot(document.getElementById('root')!).render(

@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { SEOHead } from '../components/SEOHead';
-import { useApp } from '../context/AppContext';
+import { SEOHead } from './SEOHead.tsx';
+import { useApp } from './AppContext.tsx';
 
 export const AboutPage: React.FC = () => {
   const { t } = useApp();

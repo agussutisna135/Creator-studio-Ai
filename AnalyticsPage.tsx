@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
-import { AdSlot } from '../../components/AdSlot';
-import { SEOHead } from '../../components/SEOHead';
-import { useApp } from '../../context/AppContext';
+import { AdSlot } from './AdSlot.tsx';
+import { SEOHead } from './SEOHead.tsx';
+import { useApp } from './AppContext.tsx';
 
 export const AnalyticsPage: React.FC = () => {
   const { t, markToolVisited } = useApp();

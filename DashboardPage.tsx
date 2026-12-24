@@ -1,10 +1,10 @@
 import React, { useMemo, useState } from 'react';
 import { ArrowRight, Clock, Search, Star, X } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import { AdSlot } from '../components/AdSlot';
-import { SEOHead } from '../components/SEOHead';
-import { useApp } from '../context/AppContext';
-import { CATEGORY_LABELS, getToolBySlug, TOOLS, type ToolCategory } from '../lib/tools';
+import { AdSlot } from './AdSlot.tsx';
+import { SEOHead } from './SEOHead.tsx';
+import { useApp } from './AppContext.tsx';
+import { CATEGORY_LABELS, getToolBySlug, TOOLS, type ToolCategory } from './tools.ts';
 
 export const DashboardPage: React.FC = () => {
   const { t, favorites, toggleFavorite, history, recentTools, projects, publicConfig } = useApp();

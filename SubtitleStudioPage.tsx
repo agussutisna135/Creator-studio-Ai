@@ -1,9 +1,9 @@
 import React, { useEffect, useState } from 'react';
 import { Download, Plus, Trash2, Wand2 } from 'lucide-react';
-import { AdSlot } from '../../components/AdSlot';
-import { SEOHead } from '../../components/SEOHead';
-import { useApp } from '../../context/AppContext';
-import { downloadTextFile } from '../../lib/api';
+import { AdSlot } from './AdSlot.tsx';
+import { SEOHead } from './SEOHead.tsx';
+import { useApp } from './AppContext.tsx';
+import { downloadTextFile } from './api.ts';
 
 interface Cue {
   id: string;

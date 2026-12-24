@@ -1,8 +1,8 @@
 import React, { useState } from 'react';
 import { CheckCircle2, Send } from 'lucide-react';
-import { SEOHead } from '../components/SEOHead';
-import { useApp } from '../context/AppContext';
-import { formatIdr } from '../lib/tools';
+import { SEOHead } from './SEOHead.tsx';
+import { useApp } from './AppContext.tsx';
+import { formatIdr } from './tools.ts';
 
 export const AdvertisePage: React.FC = () => {
   const { t, publicConfig, notify } = useApp();

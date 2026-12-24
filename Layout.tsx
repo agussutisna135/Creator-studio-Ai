@@ -15,9 +15,9 @@ import {
   FolderArchive,
 } from 'lucide-react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
-import { useApp } from '../context/AppContext';
-import { trackPageView } from '../lib/api';
-import { CATEGORY_LABELS, getToolBySlug, TOOLS, type ToolCategory } from '../lib/tools';
+import { useApp } from './AppContext.tsx';
+import { trackPageView } from './api.ts';
+import { CATEGORY_LABELS, getToolBySlug, TOOLS, type ToolCategory } from './tools.ts';
 import { AdSlot } from './AdSlot';
 import { OfflineIndicator, PWAInstallButton } from './PWAInstallButton';
 import { ToastContainer } from './ToastContainer';

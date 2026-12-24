@@ -1,3 +1,5 @@
+const API_BASE = (import.meta.env.VITE_API_BASE_URL || '').replace(/\/+$/, '');
+
 export interface AdSensePublicConfig {
   enabled: boolean;
   publisherId: string;
@@ -69,7 +71,7 @@ export interface PublicConfigResponse {
 
 export async function fetchPublicConfig(): Promise<PublicConfigResponse | null> {
   try {
-    const res = await fetch('/api/public/config');
+    const res = await fetch(`${API_BASE}/api/public/config`);
     if (!res.ok) return null;
     return await res.json();
   } catch {
@@ -79,7 +81,7 @@ export async function fetchPublicConfig(): Promise<PublicConfigResponse | null> 
 
 export async function trackPageView(toolSlug?: string): Promise<void> {
   try {
-    await fetch('/api/public/track-view', {
+    await fetch(`${API_BASE}/api/public/track-view`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ toolSlug: toolSlug || '' }),
@@ -91,7 +93,7 @@ export async function trackPageView(toolSlug?: string): Promise<void> {
 
 export async function trackLocalRun(): Promise<void> {
   try {
-    await fetch('/api/public/track-local-run', { method: 'POST' });
+    await fetch(`${API_BASE}/api/public/track-local-run`, { method: 'POST' });
   } catch {
     // non-blocking
   }
@@ -99,7 +101,7 @@ export async function trackLocalRun(): Promise<void> {
 
 export async function trackAdImpression(adId: string): Promise<void> {
   try {
-    await fetch('/api/public/ad-impression', {
+    await fetch(`${API_BASE}/api/public/ad-impression`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ adId }),
@@ -111,7 +113,7 @@ export async function trackAdImpression(adId: string): Promise<void> {
 
 export async function trackAdClick(adId: string): Promise<void> {
   try {
-    await fetch('/api/public/ad-click', {
+    await fetch(`${API_BASE}/api/public/ad-click`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ adId }),
@@ -145,7 +147,7 @@ export interface AiGenerateResponse<T = unknown> {
 
 export async function callAiGenerate<T = unknown>(payload: AiGenerateRequest): Promise<AiGenerateResponse<T>> {
   try {
-    const res = await fetch('/api/ai/generate', {
+    const res = await fetch(`${API_BASE}/api/ai/generate`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(payload),
@@ -167,7 +169,7 @@ export async function callAiChat(
   language: 'id' | 'en'
 ): Promise<{ ok: boolean; reply?: string; model?: string; error?: string; code?: string }> {
   try {
-    const res = await fetch('/api/ai/chat', {
+    const res = await fetch(`${API_BASE}/api/ai/chat`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ messages, language }),

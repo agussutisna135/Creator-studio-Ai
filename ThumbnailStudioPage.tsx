@@ -18,9 +18,9 @@ import {
   Type,
   Upload,
 } from 'lucide-react';
-import { AdSlot } from '../../components/AdSlot';
-import { SEOHead } from '../../components/SEOHead';
-import { useApp } from '../../context/AppContext';
+import { AdSlot } from './AdSlot.tsx';
+import { SEOHead } from './SEOHead.tsx';
+import { useApp } from './AppContext.tsx';
 
 type LayerType = 'text' | 'image' | 'rect';
 

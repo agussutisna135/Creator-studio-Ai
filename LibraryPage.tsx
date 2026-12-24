@@ -1,11 +1,11 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Copy, Download, Star, Trash2, Upload } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import { SEOHead } from '../../components/SEOHead';
-import { useApp } from '../../context/AppContext';
-import { copyToClipboard, downloadTextFile } from '../../lib/api';
-import { createFullBackup, restoreFullBackup, type ExportBackup } from '../../lib/storage';
-import { getToolBySlug } from '../../lib/tools';
+import { SEOHead } from './SEOHead.tsx';
+import { useApp } from './AppContext.tsx';
+import { copyToClipboard, downloadTextFile } from './api.ts';
+import { createFullBackup, restoreFullBackup, type ExportBackup } from './storage.ts';
+import { getToolBySlug } from './tools.ts';
 
 export const LibraryPage: React.FC = () => {
   const { t, projects, removeProject, refreshProjects, history, favorites, toggleFavorite, markToolVisited, notify } = useApp();

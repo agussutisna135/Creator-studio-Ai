@@ -72,3 +72,24 @@ Seluruh panggilan AI dilakukan melalui backend (`server/gemini.ts`) menggunakan 
 - Token sesi admin (`Authorization: Bearer`) hanya disimpan di memori React, bukan `localStorage`.
 - URL tujuan iklan dan tautan divalidasi hanya menerima skema `http:` / `https:`.
 - File banner upload divalidasi format MIME, batas ukuran 2 MB, dan dibatasi ketat di dalam direktori `data/uploads/`.
+
+
+## Deploy ke GitHub Pages
+
+Repository ini dapat menampilkan frontend statis di GitHub Pages. Workflow ada di
+`.github/workflows/deploy.yml` dan membangun aplikasi dengan `GITHUB_PAGES=true`.
+Setelah push ke branch `main`, buka **Settings → Pages** dan pilih **GitHub Actions**
+sebagai Build and deployment source.
+
+URL project:
+`https://agussutisna135.github.io/Creator-studio-Ai/`
+
+GitHub Pages hanya menjalankan file statis. Karena itu fitur yang membutuhkan Express/API
+(seperti Gemini AI server, login/admin, statistik server, pengelolaan iklan, dan upload
+banner) tidak aktif hanya dengan GitHub Pages. Generator Mode Lokal dan fitur yang
+memproses data di browser tetap dapat digunakan.
+
+Untuk mengaktifkan API, deploy `server.ts` ke layanan Node.js terpisah, atur
+`GEMINI_API_KEY` sebagai secret di layanan backend, izinkan CORS untuk domain GitHub Pages,
+lalu set `VITE_API_BASE_URL` ke URL backend saat proses build frontend. Jangan pernah
+menaruh `GEMINI_API_KEY` di variabel `VITE_*` atau source frontend.

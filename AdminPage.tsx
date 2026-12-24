@@ -8,9 +8,9 @@ import {
   Trash2,
   Upload,
 } from 'lucide-react';
-import { SEOHead } from '../components/SEOHead';
-import { useApp } from '../context/AppContext';
-import { formatIdr, TOOLS } from '../lib/tools';
+import { SEOHead } from './SEOHead.tsx';
+import { useApp } from './AppContext.tsx';
+import { formatIdr, TOOLS } from './tools.ts';
 
 interface AdminDashboardData {
   summary: {

@@ -1,8 +1,8 @@
 import React, { useEffect, useRef } from 'react';
 import { ExternalLink } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import { useApp } from '../context/AppContext';
-import { trackAdClick, trackAdImpression } from '../lib/api';
+import { useApp } from './AppContext.tsx';
+import { trackAdClick, trackAdImpression } from './api.ts';
 
 type Placement = 'header' | 'sidebar' | 'toolBottom' | 'inFeed' | 'footer';
 

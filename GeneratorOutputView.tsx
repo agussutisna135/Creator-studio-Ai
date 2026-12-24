@@ -1,7 +1,7 @@
 import React from 'react';
 import { Copy, ExternalLink } from 'lucide-react';
-import { useApp } from '../../context/AppContext';
-import { copyToClipboard } from '../../lib/api';
+import { useApp } from './AppContext.tsx';
+import { copyToClipboard } from './api.ts';
 
 function SectionBlock({
   title,

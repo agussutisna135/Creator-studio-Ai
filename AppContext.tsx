@@ -1,5 +1,5 @@
 import React, { createContext, useCallback, useContext, useEffect, useState } from 'react';
-import { fetchPublicConfig, type PublicConfigResponse } from '../lib/api';
+import { fetchPublicConfig, type PublicConfigResponse } from './api.ts';
 import {
   DEFAULT_BRAND_KIT,
   getFavorites,
@@ -20,7 +20,7 @@ import {
   type BrandKitData,
   type SavedProject,
   type UsageHistoryItem,
-} from '../lib/storage';
+} from './storage.ts';
 
 interface ToastMessage {
   id: string;

@@ -1,8 +1,8 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Copy, Loader2, Send, Trash2 } from 'lucide-react';
-import { SEOHead } from '../../components/SEOHead';
-import { useApp } from '../../context/AppContext';
-import { callAiChat, copyToClipboard } from '../../lib/api';
+import { SEOHead } from './SEOHead.tsx';
+import { useApp } from './AppContext.tsx';
+import { callAiChat, copyToClipboard } from './api.ts';
 
 interface ChatItem {
   id: string;

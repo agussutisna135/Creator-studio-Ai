@@ -1,8 +1,8 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Save, Upload, X } from 'lucide-react';
-import { SEOHead } from '../../components/SEOHead';
-import { useApp } from '../../context/AppContext';
-import type { BrandKitData } from '../../lib/storage';
+import { SEOHead } from './SEOHead.tsx';
+import { useApp } from './AppContext.tsx';
+import type { BrandKitData } from './storage.ts';
 
 export const BrandKitPage: React.FC = () => {
   const { t, brandKit, updateBrandKit, markToolVisited, notify } = useApp();

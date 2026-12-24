@@ -12,12 +12,12 @@ import {
   Cpu,
 } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import { useApp } from '../../context/AppContext';
-import { callAiGenerate, copyToClipboard, downloadTextFile, trackLocalRun } from '../../lib/api';
-import { generateLocalOutput } from '../../lib/localGenerator';
-import { CONTENT_STYLES, PLATFORMS, TOOLS, type ToolMeta } from '../../lib/tools';
-import { AdSlot } from '../AdSlot';
-import { SEOHead } from '../SEOHead';
+import { useApp } from './AppContext.tsx';
+import { callAiGenerate, copyToClipboard, downloadTextFile, trackLocalRun } from './api.ts';
+import { generateLocalOutput } from './localGenerator.ts';
+import { CONTENT_STYLES, PLATFORMS, TOOLS, type ToolMeta } from './tools.ts';
+import { AdSlot } from './AdSlot.tsx';
+import { SEOHead } from './SEOHead.tsx';
 import { formatOutputAsPlainText, GeneratorOutputView } from './GeneratorOutputView';
 
 export const GeneratorWorkbench: React.FC<{ tool: ToolMeta }> = ({ tool }) => {

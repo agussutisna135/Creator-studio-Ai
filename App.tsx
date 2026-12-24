@@ -1,20 +1,20 @@
 import { Navigate, Route, Routes, useParams } from 'react-router-dom';
-import { Layout } from './components/Layout';
-import { GeneratorWorkbench } from './components/tools/GeneratorWorkbench';
-import { getToolBySlug } from './lib/tools';
-import { AdminPage } from './pages/AdminPage';
-import { AdvertisePage } from './pages/AdvertisePage';
-import { DashboardPage } from './pages/DashboardPage';
-import { AboutPage, ContactPage, PrivacyPage, TermsPage } from './pages/InfoPages';
-import { AiAssistantPage } from './pages/tools/AiAssistantPage';
-import { AnalyticsPage } from './pages/tools/AnalyticsPage';
-import { BrandKitPage } from './pages/tools/BrandKitPage';
-import { ContentPlannerPage } from './pages/tools/ContentPlannerPage';
-import { LibraryPage } from './pages/tools/LibraryPage';
-import { SubtitleStudioPage } from './pages/tools/SubtitleStudioPage';
-import { TeleprompterPage } from './pages/tools/TeleprompterPage';
-import { ThumbnailStudioPage } from './pages/tools/ThumbnailStudioPage';
-import { VoiceOverPage } from './pages/tools/VoiceOverPage';
+import { Layout } from './Layout.tsx';
+import { GeneratorWorkbench } from './GeneratorWorkbench.tsx';
+import { getToolBySlug } from './tools.ts';
+import { AdminPage } from './AdminPage.tsx';
+import { AdvertisePage } from './AdvertisePage.tsx';
+import { DashboardPage } from './DashboardPage.tsx';
+import { AboutPage, ContactPage, PrivacyPage, TermsPage } from './InfoPages.tsx';
+import { AiAssistantPage } from './AiAssistantPage.tsx';
+import { AnalyticsPage } from './AnalyticsPage.tsx';
+import { BrandKitPage } from './BrandKitPage.tsx';
+import { ContentPlannerPage } from './ContentPlannerPage.tsx';
+import { LibraryPage } from './LibraryPage.tsx';
+import { SubtitleStudioPage } from './SubtitleStudioPage.tsx';
+import { TeleprompterPage } from './TeleprompterPage.tsx';
+import { ThumbnailStudioPage } from './ThumbnailStudioPage.tsx';
+import { VoiceOverPage } from './VoiceOverPage.tsx';
 
 function ToolRouter() {
   const { slug = '' } = useParams();
